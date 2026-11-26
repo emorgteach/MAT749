@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#00b3a4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#03403b" media="(prefers-color-scheme: dark)">
+  <title>Lesson 3 · Students should have agency in your class. Give them meaningful choices.</title>
+  <style>
+    :root {
+      --bg: #00b3a4; --bg-2: #00796f; --grid: rgba(255, 255, 255, 0.12);
+      --card: #ffffff; --pop: #ff5e1a; --emph: #e8500f;
+      --label-a: #c2410c; --label-b: #00796f;
+      --ink: #0a2e2b; --muted: #3f625e; --rule: rgba(0, 0, 0, 0.10);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #03403b; --bg-2: #01201d; --grid: rgba(255, 255, 255, 0.07);
+        --card: #075a53; --pop: #ff6a2b; --emph: #ff8a4c;
+        --label-a: #ff8a4c; --label-b: #5fe8da;
+        --ink: #effffd; --muted: #a3d4cf; --rule: rgba(255, 255, 255, 0.14);
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; }
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 28px 22px;
+      background-color: var(--bg);
+      background-image:
+        linear-gradient(var(--grid) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid) 1px, transparent 1px),
+        linear-gradient(160deg, var(--bg) 0%, var(--bg-2) 100%);
+      background-size: 24px 24px, 24px 24px, 100% 100%;
+      background-attachment: fixed;
+      color: var(--ink);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      width: 100%;
+      max-width: 560px;
+      background: var(--card);
+      border-radius: 16px;
+      border-left: 8px solid var(--pop);
+      padding: 36px 30px 28px;
+      box-shadow: 10px 10px 0 var(--pop);
+    }
+    .label {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin: 0 0 22px;
+    }
+    .label span:first-child { color: var(--label-a); }
+    .label span:last-child { color: var(--label-b); }
+    .lesson {
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      font-size: clamp(1.55rem, 6.3vw, 2.15rem);
+      line-height: 1.25;
+      font-weight: 700;
+      margin: 0;
+      text-wrap: balance;
+    }
+    .lesson em { font-style: normal; color: var(--emph); }
+    footer {
+      margin-top: 30px;
+      padding-top: 16px;
+      border-top: 2px solid var(--rule);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="label"><span>Lesson 03</span><span>of 10</span></p>
+    <h1 class="lesson">Students should have <em>agency</em> in your class. Give them meaningful choices.</h1>
+    <footer>Lessons from MAT 749</footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#d4009b" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#4a0036" media="(prefers-color-scheme: dark)">
+  <title>Lesson 4 · We must be intentional with our grade weights. What are we trying to communicate, and why do we grade?</title>
+  <style>
+    :root {
+      --bg: #d4009b; --bg-2: #94006c; --grid: rgba(255, 255, 255, 0.12);
+      --card: #ffffff; --pop: #b8ff1f; --emph: #c2008e;
+      --label-a: #9c0072; --label-b: #4d7a00;
+      --ink: #3a0029; --muted: #7a4a68; --rule: rgba(0, 0, 0, 0.10);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #4a0036; --bg-2: #24001a; --grid: rgba(255, 255, 255, 0.07);
+        --card: #66004b; --pop: #b8ff1f; --emph: #c8ff4d;
+        --label-a: #c8ff4d; --label-b: #ff7ad1;
+        --ink: #fff0fa; --muted: #e0a8cc; --rule: rgba(255, 255, 255, 0.14);
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; }
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 28px 22px;
+      background-color: var(--bg);
+      background-image:
+        linear-gradient(var(--grid) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid) 1px, transparent 1px),
+        linear-gradient(160deg, var(--bg) 0%, var(--bg-2) 100%);
+      background-size: 24px 24px, 24px 24px, 100% 100%;
+      background-attachment: fixed;
+      color: var(--ink);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      width: 100%;
+      max-width: 560px;
+      background: var(--card);
+      border-radius: 16px;
+      border-left: 8px solid var(--pop);
+      padding: 36px 30px 28px;
+      box-shadow: 10px 10px 0 var(--pop);
+    }
+    .label {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin: 0 0 22px;
+    }
+    .label span:first-child { color: var(--label-a); }
+    .label span:last-child { color: var(--label-b); }
+    .lesson {
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      font-size: clamp(1.4rem, 5.6vw, 1.95rem);
+      line-height: 1.25;
+      font-weight: 700;
+      margin: 0;
+      text-wrap: balance;
+    }
+    .lesson em { font-style: normal; color: var(--emph); }
+    footer {
+      margin-top: 30px;
+      padding-top: 16px;
+      border-top: 2px solid var(--rule);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="label"><span>Lesson 04</span><span>of 10</span></p>
+    <h1 class="lesson">We must be <em>intentional</em> with our grade weights. What are we trying to communicate, and why do we grade?</h1>
+    <footer>Lessons from MAT 749</footer>
+  </main>
+</body>
+</html>

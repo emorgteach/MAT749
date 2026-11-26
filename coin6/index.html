@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#00c853" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#053d1e" media="(prefers-color-scheme: dark)">
+  <title>Lesson 6 · Don’t run cookbook labs! Redesign them around genuine scientific inquiry.</title>
+  <style>
+    :root {
+      --bg: #00c853; --bg-2: #00913c; --grid: rgba(255, 255, 255, 0.12);
+      --card: #ffffff; --pop: #9d4dff; --emph: #7a2ee6;
+      --label-a: #6a1fd6; --label-b: #00803a;
+      --ink: #0c2e1a; --muted: #47664f; --rule: rgba(0, 0, 0, 0.10);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #053d1e; --bg-2: #021f0f; --grid: rgba(255, 255, 255, 0.07);
+        --card: #0a5a2d; --pop: #b47aff; --emph: #c79bff;
+        --label-a: #c79bff; --label-b: #5cf59a;
+        --ink: #effff4; --muted: #a6d8b8; --rule: rgba(255, 255, 255, 0.14);
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; }
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 28px 22px;
+      background-color: var(--bg);
+      background-image:
+        linear-gradient(var(--grid) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid) 1px, transparent 1px),
+        linear-gradient(160deg, var(--bg) 0%, var(--bg-2) 100%);
+      background-size: 24px 24px, 24px 24px, 100% 100%;
+      background-attachment: fixed;
+      color: var(--ink);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      width: 100%;
+      max-width: 560px;
+      background: var(--card);
+      border-radius: 16px;
+      border-left: 8px solid var(--pop);
+      padding: 36px 30px 28px;
+      box-shadow: 10px 10px 0 var(--pop);
+    }
+    .label {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin: 0 0 22px;
+    }
+    .label span:first-child { color: var(--label-a); }
+    .label span:last-child { color: var(--label-b); }
+    .lesson {
+      font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      font-size: clamp(1.55rem, 6.3vw, 2.15rem);
+      line-height: 1.25;
+      font-weight: 700;
+      margin: 0;
+      text-wrap: balance;
+    }
+    .lesson em { font-style: normal; color: var(--emph); }
+    footer {
+      margin-top: 30px;
+      padding-top: 16px;
+      border-top: 2px solid var(--rule);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="label"><span>Lesson 06</span><span>of 10</span></p>
+    <h1 class="lesson"><em>Don’t run cookbook labs!</em> Redesign them around genuine scientific inquiry.</h1>
+    <footer>Lessons from MAT 749</footer>
+  </main>
+</body>
+</html>
